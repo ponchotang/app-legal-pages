@@ -1,3 +1,8 @@
+---
+title: Keepsake Privacy Policy
+permalink: /keepsake/privacy
+---
+
 # Keepsake Privacy Policy
 
 **Effective date: 24 December 2026**
@@ -62,4 +67,4 @@ with a new effective date.
 
 ## Contact
 
-Questions about this policy: [{{SUPPORT_EMAIL}}](mailto:{{SUPPORT_EMAIL}}).
+Questions about this policy: [support@ponchotang.me](mailto:support@ponchotang.me).

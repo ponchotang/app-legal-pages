@@ -1,6 +1,11 @@
+---
+title: Keepsake Support
+permalink: /keepsake/support
+---
+
 # Keepsake Support
 
-Need help with Keepsake? Email [{{SUPPORT_EMAIL}}](mailto:{{SUPPORT_EMAIL}}) and
+Need help with Keepsake? Email [support@ponchotang.me](mailto:support@ponchotang.me) and
 include your iPhone model and iOS version if something isn't working.
 
 ## Common questions

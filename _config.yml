@@ -1,0 +1,15 @@
+# GitHub Pages (Jekyll) settings for the public legal and support site.
+# Each app's pages set their own permalink, e.g. /keepsake/privacy, so the URL
+# doesn't depend on the apps/ folder layout.
+theme: jekyll-theme-primer
+title: App support and privacy
+description: Privacy policies and support pages for Andy Tang's apps
+
+# Never publish templates or working notes: only pages with a permalink.
+# List each README by path: add new apps' READMEs here too.
+exclude:
+  - templates
+  - README.md
+  - apps/README.md
+  - apps/keepsake/README.md
+  - apps/progress-pics/README.md

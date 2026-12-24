@@ -2,10 +2,10 @@
 
 Bundle ID: `me.ponchotang.Keepsake` · App Store name: Keepsake: Collection Tracker
 
-| Page | File | Planned public path |
+| Page | File | Public URL |
 | --- | --- | --- |
-| Privacy policy | `privacy.md` | `/keepsake/privacy` |
-| Support | `support.md` | `/keepsake/support` |
+| Privacy policy | `privacy.md` | https://ponchotang.github.io/app-legal-pages/keepsake/privacy |
+| Support | `support.md` | https://ponchotang.github.io/app-legal-pages/keepsake/support |
 
 No terms page: Keepsake has no accounts, no shared content and (for now) no paid
 content, so Apple's standard EULA covers it.
@@ -29,6 +29,7 @@ which would add a StoreKit section).
 
 ## Before publishing
 
-- [ ] Fill in the support email (`{{SUPPORT_EMAIL}}` in both pages)
-- [ ] Hosting decided and deployed
+- [x] Support email: support@ponchotang.me (same as Passora)
+- [x] Hosting: GitHub Pages from this repo (public), built by Jekyll from `main`
+- [ ] Pages live and both URLs load
 - [ ] URLs written into Keepsake's `appstore/metadata/en-AU/privacy_url.txt` and `support_url.txt`
